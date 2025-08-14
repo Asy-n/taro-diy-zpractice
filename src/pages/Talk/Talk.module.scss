@@ -1,0 +1,44 @@
+.talk {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    background-color: #dedede;
+}
+.talkTop {
+    height: 100px;
+    width: 100vw;
+    background-color: #fff;
+}
+.talkScroll {
+    height: calc(100vh - 200px);
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.talkBottom {
+    height: 100px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+
+}
+.talkInputBtn {
+    width: 100px;
+    height: 40px;
+    background-color: hsl(55, 100%, 57%);
+    font-size: 20px;
+    text-align: center;
+}
+
+.loadingMore {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    color: #999;
+    font-size: 14px;
+}

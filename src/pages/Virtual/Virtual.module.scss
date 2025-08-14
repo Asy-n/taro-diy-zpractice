@@ -1,0 +1,47 @@
+.scrollView {
+    width: 200px;
+}
+.VitualItem {
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    background-color: #fff;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+.VirtualContainer {
+    height: calc(100vh - 40px);
+    box-sizing: border-box;
+    margin: 20px;
+    /* 基础渐变背景 */
+    background: linear-gradient(135deg, #f5f7fa 0%, #d3dbe9 100%);
+
+    /* 柔和阴影增加层次感 */
+    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.5),
+        0 4px 15px rgba(0, 0, 0, 0.1);
+
+    /* 圆角设计 */
+    border-radius: 12px;
+
+    /* 内边距保证内容不贴边 */
+    padding: 20px;
+
+    /* 过渡动画 */
+    transition: all 0.3s ease;
+
+    /* 防止内容溢出 */
+    overflow: hidden;
+
+    /* 可选：添加一个很细的边框 */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* 悬停效果（可选） */
+.VirtualContainer:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 0 25px rgba(255, 255, 255, 0.6),
+        0 6px 20px rgba(0, 0, 0, 0.15);
+}
